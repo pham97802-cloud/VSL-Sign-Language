@@ -1,0 +1,10 @@
+HUONG DAN CHAY UNG DUNG WEB NHAN DIEN NGON NGU KY HIEU (YOLOv8)
+==================================================================
+
+Buoc 1: Giai nen thu muc nay ra may tinh (vi du: D:\VSL_Web_ban_don_gian).
+Buoc 2: Tai tep trong so 'best.pt' tu Google Drive ve va dan vao CUNG THU MUC voi tep 'app.py'.
+Buoc 3: Mo thanh dia chi thu muc (o tren cung File Explorer), go 'cmd' roi bam Enter.
+Buoc 4: Cai dat thu vien (chi lam 1 lan dau):
+        pip install -r requirements.txt
+Buoc 5: Chay ung dung Web:
+        streamlit run app.py
